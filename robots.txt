@@ -1,0 +1,20 @@
+# robots.txt – Takterl FlexCo
+# Nutzungsvorbehalt gemäß § 42h Abs. 6 UrhG (Text- und Data-Mining):
+# Suchmaschinen dürfen die Seite indexieren, KI-Training ist nicht erlaubt.
+
+User-agent: *
+Allow: /
+Content-Signal: search=yes, ai-train=no, ai-input=no
+
+# Bekannte KI-Crawler komplett ausschließen
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /

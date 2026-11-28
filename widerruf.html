@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Takterl | Vertrag widerrufen</title>
+  <meta name="description" content="Online vom Takterl-Vertrag zurücktreten.">
+  <link rel="icon" href="assets/img/takterl-bildmarke.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/cookies.js" defer></script>
+
+  <script src="assets/js/forms.js" defer></script>
+  <script src="assets/js/widerruf.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <p class="notice">Studienprojekt TU Wien: fiktives Unternehmen, keine echten Käufe.</p>
+    <div class="container masthead">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <path d="M19.5 5h9l6.5 35h-22z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+          <rect x="9" y="39" width="30" height="5" rx="2.5" fill="#fff"/>
+          <line x1="24" y1="37" x2="33" y2="9" stroke="#f0b24a" stroke-width="3" stroke-linecap="round"/>
+          <rect x="27.2" y="17" width="6" height="4.5" rx="1.2" fill="#f0b24a" transform="rotate(18 30.2 19.25)"/>
+          <circle cx="24" cy="37" r="2.2" fill="#f0b24a"/>
+        </svg>
+        <span>Takterl<span class="sr-only">, zur Startseite</span></span>
+      </a>
+      <p class="tagline">Die Übe-App für Musiker:innen</p>
+    </div>
+    <nav class="navbar" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="lizenz.html">Lizenz</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container layout">
+    <main id="inhalt" tabindex="-1">
+
+    <div class="container page-head prose">
+      <h1>Vertrag widerrufen</h1>
+      <p class="section__intro">Hier kannst du online vom Vertrag zurücktreten, ohne Konto und ohne Login.
+        Die Rücktrittsfrist beträgt 14 Tage ab Vertragsabschluss. Es genügt, wenn du die Erklärung innerhalb der Frist abschickst.</p>
+      <noscript><p class="callout">Das Online-Formular dieser Demo benötigt JavaScript. Du kannst stattdessen das Muster-Widerrufsformular unten verwenden.</p></noscript>
+    </div>
+
+    <section class="section section--sand" aria-labelledby="formular-titel">
+      <div class="container narrow">
+        <h2 id="formular-titel">Online-Widerruf</h2>
+        <form id="widerruf" class="form card" aria-labelledby="formular-titel">
+          <p class="hint">Alle mit <span aria-hidden="true">*</span><span class="sr-only">Sternchen</span> markierten Felder sind Pflichtfelder.</p>
+
+          <div class="field">
+            <label for="w-name">Vor- und Nachname <span aria-hidden="true">*</span></label>
+            <input type="text" id="w-name" name="name" autocomplete="name" required
+                   data-error="Bitte gib deinen Namen an.">
+          </div>
+
+          <div class="field">
+            <label for="w-bestellnr">Bestellnummer <span aria-hidden="true">*</span></label>
+            <p class="hint" id="w-bestellnr-hint">Steht in deiner Bestellbestätigung, z. B. TK-2026-12345.</p>
+            <input type="text" id="w-bestellnr" name="bestellnr" required
+                   pattern="[Tt][Kk]-[0-9]{4}-[0-9]{5}" aria-describedby="w-bestellnr-hint"
+                   data-error="Bitte gib die Bestellnummer im Format TK-2026-12345 ein.">
+          </div>
+
+          <div class="field">
+            <label for="w-email">E-Mail-Adresse für die Eingangsbestätigung <span aria-hidden="true">*</span></label>
+            <input type="email" id="w-email" name="email" autocomplete="email" required>
+          </div>
+
+          <fieldset id="gruppe-umfang" data-group>
+            <legend>Was möchtest du widerrufen? <span aria-hidden="true">*</span></legend>
+            <div class="choice">
+              <input type="radio" id="umfang-ganz" name="umfang" value="ganz" required checked>
+              <label for="umfang-ganz">Den gesamten Vertrag</label>
+            </div>
+            <div class="choice">
+              <input type="radio" id="umfang-teil" name="umfang" value="teil">
+              <label for="umfang-teil">Nur einen Teil des Vertrags</label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="w-teil">Bei Teilwiderruf: Welche Teile? (optional)</label>
+            <textarea id="w-teil" name="teil" rows="3"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--wide">Widerruf bestätigen</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="muster" aria-labelledby="muster-titel">
+      <div class="container narrow prose">
+        <h2 id="muster-titel">Muster-Widerrufsformular</h2>
+        <p>Wenn du lieber per E-Mail oder Post widerrufen möchtest, kannst du dieses Formular verwenden (Anhang I Teil B FAGG). Du musst es aber nicht verwenden.</p>
+        <blockquote class="callout">
+          <p>An Takterl FlexCo, Musterstraße 12, 4020 Linz, Österreich, E-Mail: widerruf@takterl.example</p>
+          <p>Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*)/die Erbringung der folgenden Dienstleistung (*)</p>
+          <p>Bestellt am (*)/erhalten am (*)<br>
+             Name des/der Verbraucher(s)<br>
+             Anschrift des/der Verbraucher(s)<br>
+             Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)<br>
+             Datum</p>
+          <p>(*) Unzutreffendes streichen.</p>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+    <aside class="sidebar" aria-label="Seitenleiste">
+      <div class="box">
+        <h2>Webshop</h2>
+        <p>Takterl Free gratis laden oder Takterl Plus abonnieren.</p>
+        <p><a class="btn" href="shop.html">Zum Shop</a></p>
+      </div>
+      <div class="box">
+        <h2>Fragen?</h2>
+        <p>office@takterl.example<br>Mo bis Fr, 9 bis 16 Uhr</p>
+        <p><a href="kontakt.html">Kontaktformular</a></p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container grid">
+      <div>
+        <h2>Kontakt</h2>
+        <ul>
+          <li>Takterl FlexCo</li>
+          <li>Musterstraße 12, 4020 Linz</li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <nav aria-label="Informationen">
+        <h2>Informationen</h2>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns &amp; Marken</a></li>
+          <li><a href="lizenz.html">Lizenz (EULA)</a></li>
+          <li><a href="medien.html">Mediennachweise</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Rechtliches">
+        <h2>Rechtliches</h2>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="widerruf.html" aria-current="page">Vertrag widerrufen</a></li>
+          <li><button type="button" class="link-button" id="cookie-einstellungen">Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="copyright">© 2026 Takterl FlexCo</p>
+  </footer>
+</body>
+</html>

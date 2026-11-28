@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Takterl | Shop</title>
+  <meta name="description" content="Takterl Free herunterladen oder Takterl Plus im Abo bestellen.">
+  <link rel="icon" href="assets/img/takterl-bildmarke.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/cookies.js" defer></script>
+
+  <script src="assets/js/forms.js" defer></script>
+  <script src="assets/js/shop.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <p class="notice">Studienprojekt TU Wien: fiktives Unternehmen, keine echten Käufe.</p>
+    <div class="container masthead">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <path d="M19.5 5h9l6.5 35h-22z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+          <rect x="9" y="39" width="30" height="5" rx="2.5" fill="#fff"/>
+          <line x1="24" y1="37" x2="33" y2="9" stroke="#f0b24a" stroke-width="3" stroke-linecap="round"/>
+          <rect x="27.2" y="17" width="6" height="4.5" rx="1.2" fill="#f0b24a" transform="rotate(18 30.2 19.25)"/>
+          <circle cx="24" cy="37" r="2.2" fill="#f0b24a"/>
+        </svg>
+        <span>Takterl<span class="sr-only">, zur Startseite</span></span>
+      </a>
+      <p class="tagline">Die Übe-App für Musiker:innen</p>
+    </div>
+    <nav class="navbar" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="shop.html" aria-current="page">Shop</a></li>
+        <li><a href="ueber-uns.html">Über uns</a></li>
+        <li><a href="lizenz.html">Lizenz</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container layout">
+    <main id="inhalt" tabindex="-1">
+
+    <div class="container page-head">
+      <h1>Shop</h1>
+      <p class="section__intro">Lade Takterl kostenlos herunter oder schalte mit einem Abo alle Funktionen frei. Alle Preise inkl.&nbsp;20&nbsp;% österreichischer USt.</p>
+      <noscript><p class="callout">Der Bestellvorgang dieser Demo benötigt JavaScript.</p></noscript>
+    </div>
+
+    <section class="section" id="free" aria-labelledby="free-titel">
+      <div class="container">
+        <div class="card product">
+          <div>
+            <h2 id="free-titel">Takterl Free</h2>
+            <p>Metronom, Stimmgerät und Übetagebuch der letzten 7 Tage. Kostenlos und ohne Konto.</p>
+            <dl class="specs">
+              <dt>Preis</dt><dd>0 €</dd>
+              <dt>Systeme</dt><dd>Windows 10/11, macOS 13 oder neuer, Android 10 oder neuer</dd>
+              <dt>Lizenz</dt><dd><a href="lizenz.html">Endnutzer-Lizenzvertrag (EULA)</a></dd>
+            </dl>
+          </div>
+          <div>
+            <button type="button" class="btn" id="free-download">Free herunterladen (Demo)</button>
+            <p id="free-status" class="status" role="status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--sand" id="plus" aria-labelledby="plus-titel">
+      <div class="container">
+        <h2 id="plus-titel">Takterl Plus bestellen</h2>
+        <p class="section__intro">Alle mit <span aria-hidden="true">*</span><span class="sr-only">Sternchen</span> markierten Felder sind Pflichtfelder.</p>
+
+        <div class="checkout">
+          <div class="card summary">
+            <h3 id="sum-titel">Deine Bestellung</h3>
+            <div aria-live="polite">
+              <dl class="summary__list">
+                <dt>Produkt</dt><dd id="sum-produkt">Takterl Plus, Monatsabo</dd>
+                <dt>Abrechnung</dt><dd id="sum-abrechnung">monatlich, jederzeit zum Monatsende kündbar</dd>
+                <dt>Netto</dt><dd id="sum-netto">3,33 €</dd>
+                <dt>USt. 20 %</dt><dd id="sum-ust">0,66 €</dd>
+                <dt class="summary__total">Gesamt</dt><dd class="summary__total" id="sum-gesamt">3,99 €</dd>
+              </dl>
+            </div>
+          </div>
+          <form id="bestellung" class="form card" aria-labelledby="plus-titel">
+
+            <fieldset id="gruppe-plan" data-group>
+              <legend>1. Abo wählen <span aria-hidden="true">*</span></legend>
+              <div class="choice">
+                <input type="radio" id="plan-monat" name="plan" value="monat" required checked>
+                <label for="plan-monat"><strong>Monatsabo:</strong> 3,99 € pro Monat, monatlich kündbar</label>
+              </div>
+              <div class="choice">
+                <input type="radio" id="plan-jahr" name="plan" value="jahr">
+                <label for="plan-jahr"><strong>Jahresabo:</strong> 34,99 € pro Jahr (entspricht 2,92 € pro Monat)</label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>2. Deine Daten</legend>
+              <div class="field">
+                <label for="name">Vor- und Nachname <span aria-hidden="true">*</span></label>
+                <input type="text" id="name" name="name" autocomplete="name" required
+                       data-error="Bitte gib deinen Vor- und Nachnamen ein.">
+              </div>
+              <div class="field">
+                <label for="email">E-Mail-Adresse <span aria-hidden="true">*</span></label>
+                <p class="hint" id="email-hint">Hierhin schicken wir Lizenzschlüssel und Rechnung.</p>
+                <input type="email" id="email" name="email" autocomplete="email" required
+                       aria-describedby="email-hint">
+              </div>
+              <div class="field">
+                <label for="land">Land <span aria-hidden="true">*</span></label>
+                <select id="land" name="land" autocomplete="country-name" required
+                        data-error="Bitte wähle dein Land aus.">
+                  <option value="">Bitte wählen</option>
+                  <option>Österreich</option>
+                  <option>Deutschland</option>
+                  <option>Italien (Südtirol)</option>
+                  <option>Anderes EU-Land</option>
+                </select>
+              </div>
+            </fieldset>
+
+            <fieldset id="gruppe-zahlung" data-group>
+              <legend>3. Zahlungsart <span aria-hidden="true">*</span></legend>
+              <p class="hint">Demo: Du wirst nicht zu einem Zahlungsdienst weitergeleitet, es fließt kein Geld.</p>
+              <div class="choice">
+                <input type="radio" id="zahlung-karte" name="zahlung" value="karte" required
+                       data-error="Bitte wähle eine Zahlungsart.">
+                <label for="zahlung-karte">Kreditkarte</label>
+              </div>
+              <div class="choice">
+                <input type="radio" id="zahlung-paypal" name="zahlung" value="paypal">
+                <label for="zahlung-paypal">PayPal</label>
+              </div>
+              <div class="choice">
+                <input type="radio" id="zahlung-sepa" name="zahlung" value="sepa">
+                <label for="zahlung-sepa">SEPA-Lastschrift</label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>4. Bedingungen</legend>
+              <div class="choice">
+                <input type="checkbox" id="eula" name="eula" value="ja" required
+                       data-error="Ohne Zustimmung zu den Lizenzbedingungen können wir dir keine Lizenz erteilen.">
+                <label for="eula">Ich akzeptiere den <a href="lizenz.html">Endnutzer-Lizenzvertrag (EULA)</a>. <span aria-hidden="true">*</span></label>
+              </div>
+              <div class="choice">
+                <input type="checkbox" id="sofortstart" name="sofortstart" value="ja" aria-describedby="sofortstart-hint">
+                <label for="sofortstart">Ich möchte Takterl Plus sofort nutzen und stimme zu, dass die Bereitstellung vor Ablauf der Rücktrittsfrist beginnt.</label>
+              </div>
+              <p class="hint" id="sofortstart-hint">
+                Freiwillig. Wenn du das ankreuzt, verlierst du dein 14-tägiges Rücktrittsrecht, sobald die Freischaltung beginnt.
+                Ohne Häkchen schalten wir dein Abo erst nach Ablauf der Rücktrittsfrist frei.
+              </p>
+              <p class="hint">Wie wir deine Daten verarbeiten, steht in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+            </fieldset>
+
+            <button type="submit" class="btn btn--wide">Zahlungspflichtig bestellen</button>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="schule" aria-labelledby="schule-titel">
+      <div class="container">
+        <h2 id="schule-titel">Takterl Musikschule</h2>
+        <p>Für Musikschulen und Lehrende: ab 20 Lizenzen, 2,50 € pro Schüler:in und Monat, jährliche Abrechnung auf Rechnung.
+           Weil wir jedes Angebot auf die Größe der Schule abstimmen, läuft die Bestellung über ein persönliches Angebot.</p>
+        <a class="btn btn--ghost" href="kontakt.html?thema=musikschule">Angebot anfragen</a>
+      </div>
+    </section>
+
+    <section class="section section--sand" id="ruecktritt" aria-labelledby="ruecktritt-titel">
+      <div class="container prose">
+        <h2 id="ruecktritt-titel">Rücktritt und Kündigung</h2>
+        <p>Als Verbraucher:in kannst du innerhalb von <strong>14 Tagen</strong> ab Vertragsabschluss ohne Angabe von Gründen vom Vertrag zurücktreten.
+           Das geht am einfachsten online über unseren Button „Vertrag widerrufen“, der auf jeder Seite unten verlinkt ist.
+           Alternativ kannst du das <a href="widerruf.html#muster">Muster-Widerrufsformular</a> per E-Mail oder Post schicken.</p>
+        <p>Hast du bei der Bestellung dem sofortigen Start zugestimmt, erlischt das Rücktrittsrecht mit Beginn der Freischaltung.</p>
+        <p>Abos kannst du unabhängig davon jederzeit kündigen: das Monatsabo zum Ende des laufenden Monats, das Jahresabo zum Ende der Laufzeit.</p>
+        <a class="btn" href="widerruf.html">Vertrag widerrufen</a>
+      </div>
+    </section>
+  </main>
+
+    <aside class="sidebar" aria-label="Seitenleiste">
+      <div class="box">
+        <h2>Webshop</h2>
+        <p>Takterl Free gratis laden oder Takterl Plus abonnieren.</p>
+        <p><a class="btn" href="shop.html">Zum Shop</a></p>
+      </div>
+      <div class="box">
+        <h2>Fragen?</h2>
+        <p>office@takterl.example<br>Mo bis Fr, 9 bis 16 Uhr</p>
+        <p><a href="kontakt.html">Kontaktformular</a></p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container grid">
+      <div>
+        <h2>Kontakt</h2>
+        <ul>
+          <li>Takterl FlexCo</li>
+          <li>Musterstraße 12, 4020 Linz</li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </div>
+      <nav aria-label="Informationen">
+        <h2>Informationen</h2>
+        <ul>
+          <li><a href="ueber-uns.html">Über uns &amp; Marken</a></li>
+          <li><a href="lizenz.html">Lizenz (EULA)</a></li>
+          <li><a href="medien.html">Mediennachweise</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Rechtliches">
+        <h2>Rechtliches</h2>
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="widerruf.html">Vertrag widerrufen</a></li>
+          <li><button type="button" class="link-button" id="cookie-einstellungen">Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="copyright">© 2026 Takterl FlexCo</p>
+  </footer>
+</body>
+</html>

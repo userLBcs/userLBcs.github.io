@@ -10,9 +10,8 @@
 
   T.initForm(form, function () {
     T.showConfirmation(form,
-      '<h2 id="bestaetigung-titel">Danke für deine Nachricht! (Demo)</h2>' +
-      '<p>Im echten Betrieb würden wir dir innerhalb von 2 Werktagen antworten. ' +
-      'Im Studienprojekt wurde nichts gesendet oder gespeichert.</p>'
+      '<h2 id="bestaetigung-titel">Nachricht gesendet (Demo)</h2>' +
+      '<p>Anfragen werden in der Regel innerhalb von zwei Werktagen beantwortet. Hinweis: Studienprojekt, es wurde keine Nachricht versendet.</p>'
     );
   });
 })(window.Takterl);

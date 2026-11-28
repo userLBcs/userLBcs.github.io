@@ -7,112 +7,105 @@
   <meta name="description" content="Erklärung zur Barrierefreiheit der Takterl-Website.">
   <link rel="icon" href="assets/img/takterl-bildmarke.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/style.css">
-  <script src="assets/js/cookies.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 
   <header class="site-header">
-    <p class="notice">Studienprojekt TU Wien: fiktives Unternehmen, keine echten Käufe.</p>
-    <div class="container masthead">
-      <a class="brand" href="index.html">
-        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-          <path d="M19.5 5h9l6.5 35h-22z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
-          <rect x="9" y="39" width="30" height="5" rx="2.5" fill="#fff"/>
-          <line x1="24" y1="37" x2="33" y2="9" stroke="#f0b24a" stroke-width="3" stroke-linecap="round"/>
-          <rect x="27.2" y="17" width="6" height="4.5" rx="1.2" fill="#f0b24a" transform="rotate(18 30.2 19.25)"/>
-          <circle cx="24" cy="37" r="2.2" fill="#f0b24a"/>
-        </svg>
-        <span>Takterl<span class="sr-only">, zur Startseite</span></span>
-      </a>
-      <p class="tagline">Die Übe-App für Musiker:innen</p>
-    </div>
-    <nav class="navbar" aria-label="Hauptnavigation">
-      <ul>
-        <li><a href="index.html">Start</a></li>
-        <li><a href="shop.html">Shop</a></li>
-        <li><a href="ueber-uns.html">Über uns</a></li>
-        <li><a href="lizenz.html">Lizenz</a></li>
-        <li><a href="kontakt.html">Kontakt</a></li>
-      </ul>
-    </nav>
+    <a class="banner" href="index.html">
+      <img src="assets/img/banner-noten.png" width="2400" height="231" alt="Notenzeile der Ode an die Freude, zur Startseite von Takterl">
+    </a>
   </header>
 
   <div class="container layout">
     <main id="inhalt" tabindex="-1">
+      <nav class="breadcrumb" aria-label="Pfad">
+        <ol>
+          <li><a href="index.html">Startseite</a></li>
+          <li aria-current="page">Barrierefreiheit</li>
+        </ol>
+      </nav>
 
       <h1>Erklärung zur Barrierefreiheit</h1>
-      <p class="section__intro">Die Takterl FlexCo möchte, dass alle Menschen diese Website nutzen können, mit oder ohne Beeinträchtigung.
-        Diese Erklärung gilt für die Website https://userlbcs.github.io. Stand: 28. November 2026.</p>
+      <p>Diese Erklärung gilt für die Website https://userlbcs.github.io. Stand: 28.11.2026</p>
 
       <h2>Rechtlicher Rahmen</h2>
-      <p>Seit 28. Juni 2025 gilt in Österreich das Barrierefreiheitsgesetz (BaFG). Es verpflichtet viele Unternehmen, die online an
-         Verbraucher:innen verkaufen, ihre Websites barrierefrei zu gestalten. Kleinstunternehmen mit weniger als 10 Beschäftigten und
-         weniger als 2 Millionen Euro Jahresumsatz sind davon ausgenommen. Das trifft auf uns zu. Wir halten uns trotzdem freiwillig daran.</p>
-      <p>Als Maßstab verwenden wir die <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2</a>,
-         Konformitätsstufe AA. Das geht über die gesetzlich geforderte WCAG 2.1 AA hinaus.</p>
+      <p>Seit 28. Juni 2025 gilt in Österreich das Barrierefreiheitsgesetz (BaFG). Kleinstunternehmen mit weniger als 10 Beschäftigten
+         und höchstens 2 Mio. Euro Jahresumsatz sind von den Anforderungen für Dienstleistungen ausgenommen. Die Takterl FlexCo fällt unter diese Ausnahme,
+         orientiert sich aber freiwillig an den <a href="https://www.w3.org/TR/WCAG22/">Web Content Accessibility Guidelines (WCAG) 2.2</a>, Stufe AA.</p>
 
       <h2>Stand der Vereinbarkeit</h2>
-      <p>Diese Website ist <strong>teilweise</strong> mit WCAG 2.2 AA vereinbar. Die Ausnahmen stehen im nächsten Abschnitt.</p>
-
-      <h3>Was wir umgesetzt haben</h3>
+      <p>Die Website ist mit WCAG 2.2 AA <strong>teilweise vereinbar</strong>. Die Abweichungen sind unten aufgeführt.</p>
+      <p>Umgesetzt wurden unter anderem:</p>
       <ul>
-        <li>Die ganze Website ist mit der Tastatur bedienbar, der Fokus ist immer sichtbar.</li>
-        <li>Ein Link „Zum Inhalt springen“ überspringt die Navigation.</li>
-        <li>Alle Seiten haben eine klare Überschriften-Struktur und Bereiche (Kopf, Navigation, Inhalt, Fußbereich).</li>
-        <li>Alle Bilder mit Inhalt haben einen Alternativtext, dekorative Grafiken werden von Screenreadern übersprungen.</li>
-        <li>Texte haben einen Kontrast von mindestens 4,5 : 1.</li>
-        <li>Die Seite lässt sich auf 200 % vergrößern und funktioniert auf schmalen Bildschirmen ab 320 Pixel Breite.</li>
-        <li>Alle Formularfelder haben Beschriftungen. Fehler werden als Liste angezeigt und vorgelesen.</li>
-        <li>Audio startet nie von selbst und hat eine Textbeschreibung.</li>
-        <li>Die Logo-Animation ist kürzer als 5 Sekunden und wird abgeschaltet, wenn im Betriebssystem „Bewegung reduzieren“ aktiviert ist.</li>
-        <li>Es gibt kein CAPTCHA und keinen Login auf der Website.</li>
+        <li>vollständige Bedienbarkeit per Tastatur mit sichtbarem Fokus</li>
+        <li>Link „Zum Inhalt springen“</li>
+        <li>Überschriftenstruktur und Seitenbereiche (Kopf, Navigation, Inhalt, Fußbereich)</li>
+        <li>Alternativtexte für Bilder</li>
+        <li>Textkontrast von mindestens 4,5 : 1</li>
+        <li>Vergrößerung auf 200 % und Darstellung ab 320 Pixel Breite ohne Informationsverlust</li>
+        <li>beschriftete Formularfelder und verständliche Fehlermeldungen</li>
+        <li>kein automatisch startendes Audio, Textbeschreibung zur Hörprobe</li>
+        <li>Animation unter 5 Sekunden, abgeschaltet bei der Systemeinstellung „Bewegung reduzieren“</li>
+        <li>kein CAPTCHA</li>
       </ul>
 
       <h2>Nicht barrierefreie Inhalte</h2>
       <ul>
-        <li><strong>Formulare brauchen JavaScript.</strong> Bestellung, Widerruf und Kontaktformular funktionieren ohne JavaScript nicht.
-            Als Alternative kann man uns jederzeit per E-Mail schreiben oder das Muster-Widerrufsformular verwenden.</li>
-        <li><strong>Keine Leichte Sprache.</strong> Unsere Rechtstexte (Lizenz, Datenschutz) gibt es nur in normaler Sprache.
-            Für die Lizenz gibt es eine kurze Zusammenfassung am Anfang.</li>
-        <li><strong>Audio-Player:</strong> Wie der Player aussieht und bedient wird, hängt vom Browser ab und ist nicht in allen Browsern gleich gut zugänglich.</li>
-        <li><strong>Externe Seiten:</strong> Für verlinkte Seiten anderer Anbieter (z. B. Wikimedia Commons) sind wir nicht verantwortlich.</li>
+        <li><strong>Formulare:</strong> Bestellung, Widerruf und Kontaktformular setzen JavaScript voraus. Alternativ ist eine Kontaktaufnahme per E-Mail
+            oder ein Widerruf mit dem Muster-Widerrufsformular möglich.</li>
+        <li><strong>Leichte Sprache:</strong> Rechtstexte sind nicht in Leichter Sprache verfügbar. Zum Lizenzvertrag gibt es eine Kurzfassung.</li>
+        <li><strong>Audio-Player:</strong> Darstellung und Bedienung hängen vom Browser ab.</li>
+        <li><strong>Externe Inhalte:</strong> Für verlinkte Seiten Dritter (z. B. Wikimedia Commons) wird keine Verantwortung übernommen.</li>
       </ul>
 
-      <h2>Wie diese Erklärung erstellt wurde</h2>
-      <p>Die Erklärung beruht auf einer <strong>Selbstbewertung</strong> vom 28. November 2026. Geprüft haben wir mit:</p>
+      <h2>Erstellung dieser Erklärung</h2>
+      <p>Die Erklärung beruht auf einer Selbstbewertung vom 28.11.2026. Geprüft wurde mit</p>
       <ul>
-        <li>automatischen Tests mit axe DevTools und WAVE (keine Fehler auf allen Seiten),</li>
-        <li>Bedienung nur mit der Tastatur,</li>
-        <li>Zoom auf 200 % und einer Bildschirmbreite von 320 Pixel,</li>
+        <li>axe DevTools und WAVE (keine Fehler auf den geprüften Seiten),</li>
+        <li>Bedienung ausschließlich per Tastatur,</li>
+        <li>Zoom auf 200 % und einer Bildschirmbreite von 320 Pixel.</li>
       </ul>
+      <p>Ein Test mit einem Screenreader wurde noch nicht durchgeführt.</p>
 
-      <h2 id="feedback">Barriere melden</h2>
-      <p>Du hast eine Barriere gefunden oder brauchst einen Inhalt in einer anderen Form? Sag uns Bescheid:</p>
+      <h2 id="feedback">Feedback und Kontakt</h2>
+      <p>Barrieren auf dieser Website können Sie uns auf folgenden Wegen melden:</p>
       <ul>
         <li>E-Mail: <a href="mailto:barrierefreiheit@takterl.example">barrierefreiheit@takterl.example</a></li>
-        <li><a href="kontakt.html?thema=barriere">Kontaktformular</a> mit dem Thema „Barriere auf der Website melden“</li>
+        <li><a href="kontakt.html?thema=barriere">Kontaktformular</a> mit dem Betreff „Barriere auf der Website melden“</li>
         <li>Telefon: <a href="tel:+43732000000">+43 732 000 000</a></li>
       </ul>
-      <p>Wir antworten innerhalb von 14 Tagen.</p>
+      <p>Meldungen werden innerhalb von 14 Tagen beantwortet.</p>
 
-      <h2>Beschwerde</h2>
-      <p>Wenn du mit unserer Antwort nicht zufrieden bist, kannst du dich an die Marktüberwachungsbehörde nach dem Barrierefreiheitsgesetz wenden.
-         Das ist die zentrale Marktüberwachung im <strong>Sozialministeriumservice, Landesstelle Oberösterreich</strong>.
-         Hinweise kann man dort über ein Kontaktformular einbringen.</p>
+      <h2>Beschwerdeverfahren</h2>
+      <p>Wenn Sie mit der Antwort nicht zufrieden sind, können Sie sich an die Marktüberwachungsbehörde nach dem Barrierefreiheitsgesetz wenden.
+         Zuständig ist das Sozialministeriumservice, Landesstelle Oberösterreich.</p>
       <p><a href="https://www.sozialministeriumservice.at">www.sozialministeriumservice.at</a></p>
-  </main>
+    </main>
 
     <aside class="sidebar" aria-label="Seitenleiste">
       <div class="box">
         <h2>Webshop</h2>
-        <p>Takterl Free gratis laden oder Takterl Plus abonnieren.</p>
+        <p>Takterl Free herunterladen oder Takterl Plus bestellen.</p>
         <p><a class="btn" href="shop.html">Zum Shop</a></p>
       </div>
+      <nav class="box" id="seitennavigation" aria-label="Seitennavigation">
+        <h2>Seiten</h2>
+        <ul class="menu">
+          <li><a href="index.html">Über uns</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="medien.html">Mediennachweise</a></li>
+          <li><a href="barrierefreiheit.html" aria-current="page">Barrierefreiheit</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="widerruf.html">Vertrag widerrufen</a></li>
+        </ul>
+      </nav>
       <div class="box">
-        <h2>Fragen?</h2>
-        <p>office@takterl.example<br>Mo bis Fr, 9 bis 16 Uhr</p>
-        <p><a href="kontakt.html">Kontaktformular</a></p>
+        <h2>Kontakt</h2>
+        <p>office@takterl.example<br>Tel. +43 732 000 000<br>Mo. bis Fr. 9 bis 16 Uhr</p>
       </div>
     </aside>
   </div>
@@ -130,7 +123,7 @@
       <nav aria-label="Informationen">
         <h2>Informationen</h2>
         <ul>
-          <li><a href="ueber-uns.html">Über uns &amp; Marken</a></li>
+          <li><a href="index.html">Über uns</a></li>
           <li><a href="lizenz.html">Lizenz (EULA)</a></li>
           <li><a href="medien.html">Mediennachweise</a></li>
           <li><a href="barrierefreiheit.html" aria-current="page">Barrierefreiheit</a></li>
@@ -142,11 +135,10 @@
           <li><a href="impressum.html">Impressum</a></li>
           <li><a href="datenschutz.html">Datenschutz</a></li>
           <li><a href="widerruf.html">Vertrag widerrufen</a></li>
-          <li><button type="button" class="link-button" id="cookie-einstellungen">Cookie-Einstellungen</button></li>
         </ul>
       </nav>
     </div>
-    <p class="copyright">© 2026 Takterl FlexCo</p>
+    <p class="copyright">© 2026 Takterl FlexCo<br>Studienprojekt an der TU Wien. Fiktives Unternehmen, es werden keine Käufe abgewickelt.</p>
   </footer>
 </body>
 </html>

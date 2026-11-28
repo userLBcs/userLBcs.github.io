@@ -3,83 +3,162 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Takterl | Startseite</title>
-  <meta name="description" content="Takterl ist eine Übe-App aus Linz mit Metronom, Stimmgerät, Tempotrainer und Übetagebuch.">
+  <title>Takterl | Über uns</title>
+  <meta name="description" content="Takterl ist eine Übungssoftware für Musikinstrumente mit Metronom, Stimmgerät, Tempotrainer und Übetagebuch.">
   <link rel="icon" href="assets/img/takterl-bildmarke.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/style.css">
-  <script src="assets/js/cookies.js" defer></script>
+  <script src="assets/js/ueber-uns.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 
   <header class="site-header">
-    <p class="notice">Studienprojekt TU Wien: fiktives Unternehmen, keine echten Käufe.</p>
-    <div class="container masthead">
-      <a class="brand" href="index.html">
-        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-          <path d="M19.5 5h9l6.5 35h-22z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
-          <rect x="9" y="39" width="30" height="5" rx="2.5" fill="#fff"/>
-          <line x1="24" y1="37" x2="33" y2="9" stroke="#f0b24a" stroke-width="3" stroke-linecap="round"/>
-          <rect x="27.2" y="17" width="6" height="4.5" rx="1.2" fill="#f0b24a" transform="rotate(18 30.2 19.25)"/>
-          <circle cx="24" cy="37" r="2.2" fill="#f0b24a"/>
-        </svg>
-        <span>Takterl<span class="sr-only">, zur Startseite</span></span>
-      </a>
-      <p class="tagline">Die Übe-App für Musiker:innen</p>
-    </div>
-    <nav class="navbar" aria-label="Hauptnavigation">
-      <ul>
-        <li><a href="index.html" aria-current="page">Start</a></li>
-        <li><a href="shop.html">Shop</a></li>
-        <li><a href="ueber-uns.html">Über uns</a></li>
-        <li><a href="lizenz.html">Lizenz</a></li>
-        <li><a href="kontakt.html">Kontakt</a></li>
-      </ul>
-    </nav>
+    <a class="banner" href="index.html">
+      <img src="assets/img/banner-noten.png" width="2400" height="231" alt="Notenzeile der Ode an die Freude, zur Startseite von Takterl">
+    </a>
   </header>
 
   <div class="container layout">
     <main id="inhalt" tabindex="-1">
-      <h1>Willkommen bei Takterl</h1>
-      <p>Takterl ist eine App zum Üben für Musiker:innen. Sie enthält ein Metronom, ein Stimmgerät, einen Tempotrainer und ein Übetagebuch
-         und läuft unter Windows, macOS und Android.</p>
+      <h1>Über uns</h1>
 
-      <h2>Funktionen</h2>
+      <h2>Unternehmen</h2>
+      <p>Die Takterl FlexCo ist ein Softwareunternehmen mit Sitz in Linz. Das Unternehmen entwickelt und vertreibt die Übungssoftware Takterl.</p>
       <ul>
-        <li><strong>Metronom:</strong> 20 bis 300 BPM, mit Betonungen und Unterteilungen</li>
-        <li><strong>Stimmgerät:</strong> für alle Instrumente, Kammerton einstellbar</li>
-        <li><strong>Übetagebuch:</strong> speichert, wie lange du geübt hast</li>
-        <li><strong>Tempotrainer:</strong> spielt eine Stelle in Schleife und wird langsam schneller</li>
+        <li><strong>Gründungsjahr:</strong> 2026</li>
+        <li><strong>Rechtsform:</strong> Flexible Kapitalgesellschaft (FlexCo)</li>
+        <li><strong>Standort:</strong> Musterstraße 12, 4020 Linz</li>
+        <li><strong>Mitarbeiter:</strong> 4</li>
+        <li><strong>Produkt:</strong> Takterl für Windows, macOS und Android</li>
+        <li><strong>Zielgruppe:</strong> Musikschülerinnen und -schüler, Hobbymusikerinnen und -musiker, Musikschulen</li>
       </ul>
 
-      <h2>Preise</h2>
+      <h2>Produkt</h2>
+      <p>Takterl ist eine Software zum Üben mit Musikinstrumenten. Sie enthält folgende Funktionen:</p>
+      <ul>
+        <li><strong>Metronom:</strong> 20 bis 300 BPM, Betonungen, Unterteilungen, optisches Signal</li>
+        <li><strong>Stimmgerät:</strong> chromatisch, Kammerton einstellbar</li>
+        <li><strong>Tempotrainer:</strong> Wiederholung von Abschnitten mit schrittweiser Temposteigerung</li>
+        <li><strong>Übetagebuch:</strong> Aufzeichnung der Übungszeiten</li>
+      </ul>
+
+      <h2>Geschäftsmodell</h2>
+      <p>Takterl wird nach dem Freemium-Modell vertrieben. Die Grundversion ist kostenlos, weitere Funktionen sind im Abonnement erhältlich.
+         Für Musikschulen gibt es eine Sammellizenz.</p>
+      <div class="table-wrap" role="region" aria-label="Tabelle der Preise, seitlich scrollbar" tabindex="0">
       <table>
         <thead>
-          <tr><th scope="col">Version</th><th scope="col">Preis</th></tr>
+          <tr><th scope="col">Version</th><th scope="col">Preis</th><th scope="col">Umfang</th></tr>
         </thead>
         <tbody>
-          <tr><td>Takterl Free</td><td>kostenlos</td></tr>
-          <tr><td>Takterl Plus</td><td>3,99 € / Monat oder 34,99 € / Jahr</td></tr>
-          <tr><td>Takterl Musikschule</td><td>2,50 € pro Schüler:in / Monat</td></tr>
+          <tr><td>Takterl Free</td><td>kostenlos</td><td>Metronom, Stimmgerät, Übetagebuch (7 Tage)</td></tr>
+          <tr><td>Takterl Plus</td><td>3,99 € pro Monat oder 34,99 € pro Jahr</td><td>alle Funktionen, bis zu 3 Geräte</td></tr>
+          <tr><td>Takterl Musikschule</td><td>2,50 € pro Person und Monat</td><td>ab 20 Lizenzen, Konto für Lehrkräfte</td></tr>
         </tbody>
       </table>
+      </div>
       <p>Alle Preise inkl. 20&nbsp;% USt. <a href="shop.html">Zum Shop</a></p>
 
-      <h2>Die Idee</h2>
+      <h2 id="marken">Marken</h2>
+      <p>Die Takterl FlexCo verwendet drei Markenformen. Alle Marken wurden selbst entworfen.</p>
+      <div class="grid">
+        <article class="card brand-card" aria-labelledby="m1">
+          <p class="brand-card__type">Marke 1: Wortbildmarke</p>
+          <div class="brand-card__show brand-card__show--dark">
+            <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <path d="M19.5 5h9l6.5 35h-22z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+              <rect x="9" y="39" width="30" height="5" rx="2.5" fill="#fff"/>
+              <line x1="24" y1="37" x2="33" y2="9" stroke="#f28c28" stroke-width="3" stroke-linecap="round"/>
+              <rect x="27.2" y="17" width="6" height="4.5" rx="1.2" fill="#f28c28" transform="rotate(18 30.2 19.25)"/>
+              <circle cx="24" cy="37" r="2.2" fill="#f28c28"/>
+            </svg>
+            <span class="brand-card__word">Takterl</span>
+          </div>
+          <h3 id="m1">Metronom und Schriftzug</h3>
+          <p>„Takterl“ ist eine österreichische Verkleinerungsform von „Takt“. Das Bildelement zeigt ein vereinfachtes Metronom mit ausgelenktem Pendel.</p>
+        </article>
+
+        <article class="card brand-card" aria-labelledby="m2">
+          <p class="brand-card__type">Marke 2: Bewegungsmarke</p>
+          <div class="brand-card__show brand-card__show--dark">
+            <svg id="bewegungsmarke" class="animiert" viewBox="0 0 48 48" role="img" aria-labelledby="m2-alt">
+              <title id="m2-alt">Animiertes Logo: Das Pendel schwingt dreimal und bleibt dann schräg stehen</title>
+              <path d="M19.5 5h9l6.5 35h-22z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
+              <rect x="9" y="39" width="30" height="5" rx="2.5" fill="#fff"/>
+              <g class="pendel">
+                <line x1="24" y1="37" x2="33" y2="9" stroke="#f28c28" stroke-width="3" stroke-linecap="round"/>
+                <rect x="27.2" y="17" width="6" height="4.5" rx="1.2" fill="#f28c28" transform="rotate(18 30.2 19.25)"/>
+              </g>
+              <circle cx="24" cy="37" r="2.2" fill="#f28c28"/>
+            </svg>
+          </div>
+          <button type="button" class="btn btn--ghost btn--small" id="nochmal">Animation abspielen</button>
+          <h3 id="m2">Pendelbewegung</h3>
+          <p>Das Pendel des Logos schwingt dreimal aus und bleibt in der Ausgangsstellung stehen. Die Animation wird beim Start der Software angezeigt.</p>
+        </article>
+
+        <article class="card brand-card" aria-labelledby="m3">
+          <p class="brand-card__type">Marke 3: Farbmarke</p>
+          <div class="brand-card__show">
+            <span class="swatch swatch--anthrazit"></span>
+            <span class="swatch swatch--orange"></span>
+          </div>
+          <h3 id="m3">Anthrazit und Orange</h3>
+          <p>Farbkombination Anthrazit (#333333) und Orange (#F28C28). Anthrazit ist die Farbe des Gehäuses, Orange die Farbe des Pendels im Logo.</p>
+        </article>
+      </div>
+
+      <h2>Nizza-Klassifikation</h2>
+      <p>Die Marken sollen für folgende Klassen angemeldet werden:</p>
+      <div class="table-wrap" role="region" aria-label="Tabelle der Nizza-Klassen, seitlich scrollbar" tabindex="0">
+      <table>
+        <thead>
+          <tr><th scope="col">Klasse</th><th scope="col">Waren / Dienstleistungen</th><th scope="col">Bezug</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>9</td><td>herunterladbare Software, Apps</td><td>Software Takterl</td></tr>
+          <tr><td>41</td><td>Unterricht, Ausbildung</td><td>Funktionen für Musikschulen</td></tr>
+          <tr><td>42</td><td>Software as a Service, Softwareentwicklung</td><td>Abonnement mit Synchronisation</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Klasse 15 (Musikinstrumente, einschließlich mechanischer Metronome) wird nicht beansprucht, da keine physischen Produkte vertrieben werden.</p>
+
+      <h2>Markenrechtliche Prüfung</h2>
+      <ul>
+        <li><strong>Wortwahl:</strong> Suche nach „Takterl“ in TMview und in der WIPO Global Brand Database ohne Treffer (Screenshots unten).</li>
+        <li><strong>Bildwahl:</strong> eigene Gestaltung, keine Vorlage verwendet.</li>
+        <li><strong>Farbwahl:</strong> keine bekannte Marke im Softwarebereich mit dieser Farbkombination.</li>
+        <li><strong>Positions- und Formwahl:</strong> Es wird keine Positions- oder Formmarke beansprucht.</li>
+      </ul>
+      <figure class="shot">
+        <img src="docs/markenrecherche/suche-takterl-1.png" width="1065" height="343" loading="lazy"
+             alt="Screenshot der Markensuche nach „Takterl“ mit der Meldung „Keine Ergebnisse für Takterl“">
+        <figcaption>Suche in TMview: keine Ergebnisse</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="docs/markenrecherche/suche-takterl-wipo-global-brand-db.png" width="1887" height="307" loading="lazy"
+             alt="Screenshot der WIPO Global Brand Database, Suche nach „Takterl“ mit der Meldung „Keine Zeilen gefunden“">
+        <figcaption>Suche in der WIPO Global Brand Database: keine Treffer</figcaption>
+      </figure>
+      <p>Die Marken sind nicht eingetragen. Das Zeichen ® wird daher nicht verwendet.</p>
+
+      <h2>Hintergrund</h2>
       <figure class="bild-rechts">
         <img src="assets/img/maelzel-metronom-1821.jpg" width="960" height="1543" loading="lazy"
              alt="Altes Metronom in Pyramidenform aus dunklem Holz mit Messingpendel">
         <figcaption>Metronom von J. N. Mälzel, um 1821. Foto: The Metropolitan Museum of Art, Public Domain, über
           <a href="https://commons.wikimedia.org/wiki/File:Metronome_MET_215848.jpg">Wikimedia Commons</a></figcaption>
       </figure>
-      <p>Das Metronom wurde 1815 von Johann Nepomuk Mälzel patentiert, der lange in Wien gelebt hat.
-         Takterl macht im Grunde das Gleiche, nur als App und mit ein paar Funktionen mehr.</p>
-      <p id="hoerprobe-titel"><strong>Hörprobe:</strong> So klingt ein klassisches Metronom bei 96 BPM.</p>
+      <p>Das mechanische Metronom wurde 1815 von Johann Nepomuk Mälzel patentiert, der lange in Wien tätig war.
+         Takterl bietet dieselbe Grundfunktion als Software und ergänzt sie um weitere Werkzeuge zum Üben.</p>
+      <p id="hoerprobe-titel"><strong>Hörprobe:</strong> mechanisches Metronom mit 96 Schlägen pro Minute</p>
       <audio controls preload="none" aria-labelledby="hoerprobe-titel" aria-describedby="hoerprobe-text">
         <source src="assets/audio/metronom-96bpm.ogg" type="audio/ogg">
+        <source src="assets/audio/metronom-96bpm.mp3" type="audio/mpeg">
         <a href="assets/audio/metronom-96bpm.ogg">Hörprobe herunterladen</a>
       </audio>
-      <p id="hoerprobe-text" class="hint">20 Sekunden gleichmäßiges Ticken. „Sound Classic Metronome 96“ von Olga Ernst,
+      <p id="hoerprobe-text" class="hint">Dauer 20 Sekunden, gleichmäßiges Ticken. „Sound Classic Metronome 96“ von Olga Ernst,
         <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de">CC BY-SA 4.0</a>, über
         <a href="https://commons.wikimedia.org/wiki/File:Sound_Classic_Metronome_96.ogg">Wikimedia Commons</a></p>
     </main>
@@ -87,13 +166,26 @@
     <aside class="sidebar" aria-label="Seitenleiste">
       <div class="box">
         <h2>Webshop</h2>
-        <p>Takterl Free gratis laden oder Takterl Plus abonnieren.</p>
+        <p>Takterl Free herunterladen oder Takterl Plus bestellen.</p>
         <p><a class="btn" href="shop.html">Zum Shop</a></p>
       </div>
+      <nav class="box" id="seitennavigation" aria-label="Seitennavigation">
+        <h2>Seiten</h2>
+        <ul class="menu">
+          <li><a href="index.html" aria-current="page">Über uns</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="medien.html">Mediennachweise</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="widerruf.html">Vertrag widerrufen</a></li>
+        </ul>
+      </nav>
       <div class="box">
-        <h2>Fragen?</h2>
-        <p>office@takterl.example<br>Mo bis Fr, 9 bis 16 Uhr</p>
-        <p><a href="kontakt.html">Kontaktformular</a></p>
+        <h2>Kontakt</h2>
+        <p>office@takterl.example<br>Tel. +43 732 000 000<br>Mo. bis Fr. 9 bis 16 Uhr</p>
       </div>
     </aside>
   </div>
@@ -111,7 +203,7 @@
       <nav aria-label="Informationen">
         <h2>Informationen</h2>
         <ul>
-          <li><a href="ueber-uns.html">Über uns &amp; Marken</a></li>
+          <li><a href="index.html">Über uns</a></li>
           <li><a href="lizenz.html">Lizenz (EULA)</a></li>
           <li><a href="medien.html">Mediennachweise</a></li>
           <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
@@ -123,11 +215,10 @@
           <li><a href="impressum.html">Impressum</a></li>
           <li><a href="datenschutz.html">Datenschutz</a></li>
           <li><a href="widerruf.html">Vertrag widerrufen</a></li>
-          <li><button type="button" class="link-button" id="cookie-einstellungen">Cookie-Einstellungen</button></li>
         </ul>
       </nav>
     </div>
-    <p class="copyright">© 2026 Takterl FlexCo</p>
+    <p class="copyright">© 2026 Takterl FlexCo<br>Studienprojekt an der TU Wien. Fiktives Unternehmen, es werden keine Käufe abgewickelt.</p>
   </footer>
 </body>
 </html>

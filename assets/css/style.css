@@ -29,36 +29,24 @@ h1, h2 {
   font-weight: normal;
 }
 h1 { font-size: 28px; margin: 0 0 15px; }
-h2 { font-size: 21px; margin: 35px 0 15px; padding-bottom: 5px; border-bottom: 2px solid #1e2a44; }
+h2 { font-size: 21px; margin: 35px 0 15px; padding-bottom: 5px; border-bottom: 2px solid #333333; }
 h3 { font-size: 16px; margin: 20px 0 8px; }
 
-a { color: #1e2a44; }
+a { color: #333333; }
 a:hover { text-decoration: none; }
 img, video { max-width: 100%; height: auto; }
-:focus-visible { outline: 3px solid #1e2a44; outline-offset: 2px; }
+:focus-visible { outline: 3px solid #333333; outline-offset: 2px; }
 
-.skip-link { position: absolute; left: 10px; top: -50px; background: #fff; color: #1e2a44; padding: 5px 10px; z-index: 10; }
+.skip-link { position: absolute; left: 10px; top: -50px; background: #fff; color: #333333; padding: 5px 10px; z-index: 10; }
 .skip-link:focus { top: 10px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
 
-/* Kopfbereich */
-.site-header { background: #1e2a44; color: #fff; }
-.notice { margin: 0; padding: 4px 20px; background: #f4f4f4; color: #222; font-size: 13px; text-align: center; }
-.masthead { display: flex; align-items: center; gap: 15px; padding-top: 25px; padding-bottom: 25px; }
-.brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-size: 30px; font-weight: 700; }
-.brand:hover { color: #fff; }
-.brand svg { width: 44px; height: 44px; }
-.tagline { margin: 0; color: #fff; font-style: italic; }
-.site-header :focus-visible { outline-color: #fff; }
-
-.navbar { background: #1e2a44; border-top: 1px solid #3b4762; }
-.navbar ul { list-style: none; margin: 0 auto; padding: 0 20px; max-width: 1000px; display: flex; flex-wrap: wrap; }
-.navbar a { display: block; padding: 10px 15px; color: #fff; text-decoration: none; font-weight: 700; }
-.navbar a:hover { text-decoration: underline; }
-.navbar a[aria-current="page"] { text-decoration: underline; }
-.navbar :focus-visible { outline-color: #fff; outline-offset: -3px; }
+/* Kopfbereich: Bannerbild (Notenzeile Ode an die Freude, gemeinfrei) */
+.site-header { background: #fff; border-bottom: 2px solid #333333; }
+.banner { display: block; max-width: 1200px; margin: 0 auto; }
+.banner img { display: block; width: 100%; height: auto; }
 
 /* Inhalt + Seitenleiste */
 .layout { display: flex; flex-wrap: wrap; gap: 40px; padding-top: 30px; padding-bottom: 50px; }
@@ -75,7 +63,7 @@ main .container { max-width: none; padding: 0; }
   display: inline-block;
   padding: 7px 16px;
   border: 0;
-  background: #1e2a44;
+  background: #333333;
   color: #fff;
   font: inherit;
   font-weight: 700;
@@ -83,8 +71,8 @@ main .container { max-width: none; padding: 0; }
   cursor: pointer;
 }
 .btn:hover { text-decoration: underline; color: #fff; }
-.btn--ghost { background: #fff; color: #1e2a44; border: 2px solid #1e2a44; }
-.btn--ghost:hover { color: #1e2a44; }
+.btn--ghost { background: #fff; color: #333333; border: 2px solid #333333; }
+.btn--ghost:hover { color: #333333; }
 .btn--small { font-size: 13px; padding: 5px 10px; margin-bottom: 10px; }
 
 .card { border: 1px solid #ddd; padding: 15px 20px; margin-bottom: 15px; }
@@ -106,7 +94,7 @@ audio { width: 100%; }
 .table-wrap { overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; margin: 10px 0 15px; font-size: 14px; }
 th, td { padding: 8px 10px; text-align: left; vertical-align: top; border-bottom: 1px solid #ddd; }
-thead th { background: #1e2a44; color: #fff; }
+thead th { background: #333333; color: #fff; }
 .media-table { min-width: 650px; }
 .media-table--narrow { min-width: 0; }
 .media-table small { font-weight: 400; color: #555; }
@@ -141,12 +129,12 @@ thead th { background: #1e2a44; color: #fff; }
 /* Über uns: Marken */
 .brand-card__type { font-size: 12px; font-weight: 700; text-transform: uppercase; color: #555; margin: 0 0 8px; }
 .brand-card__show { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 110px; margin-bottom: 10px; background: #f4f4f4; }
-.brand-card__show--dark { background: #1e2a44; }
+.brand-card__show--dark { background: #333333; }
 .brand-card__show svg { width: 60px; height: 60px; }
 .brand-card__word { color: #fff; font-size: 26px; font-weight: 700; }
 .swatch { width: 50px; height: 50px; border: 1px solid #ddd; }
-.swatch--navy { background: #1e2a44; }
-.swatch--brass { background: #f0b24a; }
+.swatch--anthrazit { background: #333333; }
+.swatch--orange { background: #f28c28; }
 .shot img { border: 1px solid #ddd; }
 
 /* Bewegungsmarke: Pendel dreht sich um den Aufhängepunkt */
@@ -161,7 +149,7 @@ thead th { background: #1e2a44; color: #fff; }
 }
 
 /* Footer */
-.site-footer { background: #1e2a44; color: #fff; padding: 25px 0 15px; }
+.site-footer { background: #333333; color: #fff; padding: 25px 0 15px; }
 .site-footer .grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; }
 .site-footer h2 {
   font-family: Georgia, serif;
@@ -181,11 +169,15 @@ thead th { background: #1e2a44; color: #fff; }
 .site-footer :focus-visible { outline-color: #fff; }
 .copyright { text-align: center; margin: 20px 0 0; font-size: 14px; }
 
-/* Cookie-Hinweis: steht ganz oben im normalen Seitenfluss, verdeckt also nichts */
-.cookie-banner { background: #f4f4f4; border-bottom: 2px solid #1e2a44; padding: 15px 0; font-size: 14px; }
-.cookie-banner h2 { font-size: 18px; margin: 0 0 5px; border: 0; padding: 0; }
-.cookie-banner .btn { margin: 5px 5px 0 0; }
+/* Navigation in der Seitenleiste */
+.menu { list-style: none; margin: 0; padding: 0; }
+.menu li { border-bottom: 1px solid #ddd; }
+.menu li:last-child { border-bottom: 0; }
+.menu a { display: block; padding: 6px 0; color: #222; text-decoration: none; }
+.menu a:hover { text-decoration: underline; }
+.menu a[aria-current="page"] { font-weight: 700; }
 
-/* Button, der wie ein Footer-Link aussieht */
-.link-button { background: none; border: 0; padding: 0; color: #fff; font: inherit; cursor: pointer; }
-.link-button:hover { text-decoration: underline; }
+/* Pfad oben auf Unterseiten */
+.breadcrumb ol { list-style: none; margin: 0 0 20px; padding: 8px 12px; background: #f4f4f4; font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px; }
+.breadcrumb li + li::before { content: "›"; margin-right: 6px; color: #555; }
+.breadcrumb a { color: #555; }

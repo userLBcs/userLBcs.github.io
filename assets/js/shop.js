@@ -5,7 +5,7 @@
 
   // Produktdaten an EINER Stelle - Preise brutto inkl. 20 % USt
   const PLANS = {
-    monat: { name: "Takterl Plus, Monatsabo", price: 3.99,  period: "monatlich, jederzeit zum Monatsende kündbar" },
+    monat: { name: "Takterl Plus, Monatsabo", price: 3.99,  period: "monatlich, kündbar zum Monatsende" },
     jahr:  { name: "Takterl Plus, Jahresabo", price: 34.99, period: "jährlich, kündbar zum Ende der Laufzeit" }
   };
   const VAT = 0.20;
@@ -16,7 +16,7 @@
   if (dlButton) {
     dlButton.addEventListener("click", function () {
       // role="status" am Ziel-Element -> Screenreader liest den Text automatisch vor
-      dlStatus.textContent = "Demo: Hier würde jetzt der Download von Takterl Free starten. Im Studienprojekt wird keine Datei ausgeliefert.";
+      dlStatus.textContent = "Demo: Im Rahmen des Studienprojekts wird keine Datei bereitgestellt.";
     });
   }
 
@@ -54,13 +54,13 @@
 
     // Nutzereingaben werden NICHT ins HTML geschrieben (kein innerHTML mit Fremddaten -> kein XSS)
     T.showConfirmation(form,
-      '<h2 id="bestaetigung-titel">Danke für deine Bestellung! (Demo)</h2>' +
+      '<h2 id="bestaetigung-titel">Bestellung eingegangen (Demo)</h2>' +
       '<p>Bestellnummer: <strong>' + orderNo + '</strong>, ' + plan.name + ', ' + T.euro(plan.price) + '.</p>' +
       '<p>' + (sofort
-        ? "Du hast den sofortigen Start gewählt: Dein Lizenzschlüssel würde jetzt per E-Mail verschickt."
-        : "Dein Lizenzschlüssel würde nach Ablauf der 14-tägigen Rücktrittsfrist freigeschaltet.") + '</p>' +
-      '<p><strong>Studienprojekt:</strong> Es wurde nichts bezahlt, und deine Eingaben wurden weder übertragen noch gespeichert.</p>' +
-      '<p>Mit der Bestellnummer kannst du den Vertrag jederzeit hier widerrufen: <a href="widerruf.html">Vertrag widerrufen</a>.</p>'
+        ? "Der Lizenzschlüssel wird per E-Mail versendet."
+        : "Die Freischaltung erfolgt nach Ablauf der 14-tägigen Rücktrittsfrist.") + '</p>' +
+      '<p>Hinweis: Studienprojekt. Es wurden keine Daten übertragen und keine Zahlung durchgeführt.</p>' +
+      '<p>Die Bestellnummer wird für einen <a href="widerruf.html">Widerruf</a> benötigt.</p>'
     );
   });
 })(window.Takterl);

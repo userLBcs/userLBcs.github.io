@@ -7,8 +7,6 @@
   <meta name="description" content="Kontakt zur Takterl FlexCo in Linz.">
   <link rel="icon" href="assets/img/takterl-bildmarke.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/style.css">
-  <script src="assets/js/cookies.js" defer></script>
-
   <script src="assets/js/forms.js" defer></script>
   <script src="assets/js/kontakt.js" defer></script>
 </head>
@@ -16,55 +14,40 @@
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 
   <header class="site-header">
-    <p class="notice">Studienprojekt TU Wien: fiktives Unternehmen, keine echten Käufe.</p>
-    <div class="container masthead">
-      <a class="brand" href="index.html">
-        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-          <path d="M19.5 5h9l6.5 35h-22z" fill="#fff" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
-          <rect x="9" y="39" width="30" height="5" rx="2.5" fill="#fff"/>
-          <line x1="24" y1="37" x2="33" y2="9" stroke="#f0b24a" stroke-width="3" stroke-linecap="round"/>
-          <rect x="27.2" y="17" width="6" height="4.5" rx="1.2" fill="#f0b24a" transform="rotate(18 30.2 19.25)"/>
-          <circle cx="24" cy="37" r="2.2" fill="#f0b24a"/>
-        </svg>
-        <span>Takterl<span class="sr-only">, zur Startseite</span></span>
-      </a>
-      <p class="tagline">Die Übe-App für Musiker:innen</p>
-    </div>
-    <nav class="navbar" aria-label="Hauptnavigation">
-      <ul>
-        <li><a href="index.html">Start</a></li>
-        <li><a href="shop.html">Shop</a></li>
-        <li><a href="ueber-uns.html">Über uns</a></li>
-        <li><a href="lizenz.html">Lizenz</a></li>
-        <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
-      </ul>
-    </nav>
+    <a class="banner" href="index.html">
+      <img src="assets/img/banner-noten.png" width="2400" height="231" alt="Notenzeile der Ode an die Freude, zur Startseite von Takterl">
+    </a>
   </header>
 
   <div class="container layout">
     <main id="inhalt" tabindex="-1">
+      <nav class="breadcrumb" aria-label="Pfad">
+        <ol>
+          <li><a href="index.html">Startseite</a></li>
+          <li aria-current="page">Kontakt</li>
+        </ol>
+      </nav>
 
       <h1>Kontakt</h1>
-      <p class="section__intro">Du hast eine Frage zu Takterl, brauchst ein Angebot für deine Musikschule oder hast eine Barriere auf unserer Website gefunden? Schreib uns.</p>
 
-      <h2>So erreichst du uns</h2>
+      <h2>Adresse</h2>
       <p>Takterl FlexCo<br>Musterstraße 12<br>4020 Linz, Österreich</p>
       <ul>
         <li>E-Mail: <a href="mailto:office@takterl.example">office@takterl.example</a></li>
         <li>Telefon: <a href="tel:+43732000000">+43 732 000 000</a></li>
-        <li>Erreichbar: Montag bis Freitag, 9 bis 16 Uhr</li>
+        <li>Erreichbarkeit: Montag bis Freitag, 9 bis 16 Uhr</li>
       </ul>
-      <p>Wir antworten normalerweise innerhalb von 2 Werktagen.</p>
+      <p>Anfragen werden in der Regel innerhalb von zwei Werktagen beantwortet.</p>
 
       <h2 id="formular-titel">Kontaktformular</h2>
-      <noscript><p class="callout">Das Formular dieser Demo braucht JavaScript. Du kannst uns aber jederzeit per E-Mail schreiben.</p></noscript>
+      <noscript><p class="callout">Für das Formular wird JavaScript benötigt. Alternativ erreichen Sie uns per E-Mail.</p></noscript>
       <form id="kontakt" class="form" aria-labelledby="formular-titel">
-        <p class="hint">Alle mit <span aria-hidden="true">*</span><span class="sr-only">Sternchen</span> markierten Felder sind Pflichtfelder.</p>
+        <p class="hint">Pflichtfelder sind mit <span aria-hidden="true">*</span><span class="sr-only">Sternchen</span> gekennzeichnet.</p>
 
         <div class="field">
           <label for="k-name">Name <span aria-hidden="true">*</span></label>
           <input type="text" id="k-name" name="name" autocomplete="name" required
-                 data-error="Bitte gib deinen Namen ein.">
+                 data-error="Bitte geben Sie Ihren Namen ein.">
         </div>
 
         <div class="field">
@@ -73,11 +56,11 @@
         </div>
 
         <div class="field">
-          <label for="k-thema">Thema <span aria-hidden="true">*</span></label>
-          <select id="k-thema" name="thema" required data-error="Bitte wähle ein Thema aus.">
+          <label for="k-thema">Betreff <span aria-hidden="true">*</span></label>
+          <select id="k-thema" name="thema" required data-error="Bitte wählen Sie einen Betreff aus.">
             <option value="">Bitte wählen</option>
             <option value="produkt">Frage zu Takterl</option>
-            <option value="musikschule">Angebot für eine Musikschule</option>
+            <option value="musikschule">Angebot für Musikschulen</option>
             <option value="barriere">Barriere auf der Website melden</option>
             <option value="datenschutz">Datenschutz</option>
             <option value="sonstiges">Sonstiges</option>
@@ -87,26 +70,39 @@
         <div class="field">
           <label for="k-nachricht">Nachricht <span aria-hidden="true">*</span></label>
           <textarea id="k-nachricht" name="nachricht" rows="6" required minlength="10"
-                    data-error="Bitte schreib eine Nachricht mit mindestens 10 Zeichen."></textarea>
+                    data-error="Bitte geben Sie eine Nachricht mit mindestens 10 Zeichen ein."></textarea>
         </div>
 
-        <p class="hint">Wir verwenden deine Angaben nur, um deine Anfrage zu beantworten, und löschen sie 6 Monate danach.
-          Mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+        <p class="hint">Ihre Angaben werden nur zur Bearbeitung der Anfrage verwendet und sechs Monate danach gelöscht.
+          Weitere Informationen in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
 
-        <button type="submit" class="btn">Nachricht senden</button>
+        <button type="submit" class="btn">Absenden</button>
       </form>
-  </main>
+    </main>
 
     <aside class="sidebar" aria-label="Seitenleiste">
       <div class="box">
         <h2>Webshop</h2>
-        <p>Takterl Free gratis laden oder Takterl Plus abonnieren.</p>
+        <p>Takterl Free herunterladen oder Takterl Plus bestellen.</p>
         <p><a class="btn" href="shop.html">Zum Shop</a></p>
       </div>
+      <nav class="box" id="seitennavigation" aria-label="Seitennavigation">
+        <h2>Seiten</h2>
+        <ul class="menu">
+          <li><a href="index.html">Über uns</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+          <li><a href="medien.html">Mediennachweise</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="widerruf.html">Vertrag widerrufen</a></li>
+        </ul>
+      </nav>
       <div class="box">
-        <h2>Fragen?</h2>
-        <p>office@takterl.example<br>Mo bis Fr, 9 bis 16 Uhr</p>
-        <p><a href="kontakt.html">Kontaktformular</a></p>
+        <h2>Kontakt</h2>
+        <p>office@takterl.example<br>Tel. +43 732 000 000<br>Mo. bis Fr. 9 bis 16 Uhr</p>
       </div>
     </aside>
   </div>
@@ -124,7 +120,7 @@
       <nav aria-label="Informationen">
         <h2>Informationen</h2>
         <ul>
-          <li><a href="ueber-uns.html">Über uns &amp; Marken</a></li>
+          <li><a href="index.html">Über uns</a></li>
           <li><a href="lizenz.html">Lizenz (EULA)</a></li>
           <li><a href="medien.html">Mediennachweise</a></li>
           <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
@@ -136,11 +132,10 @@
           <li><a href="impressum.html">Impressum</a></li>
           <li><a href="datenschutz.html">Datenschutz</a></li>
           <li><a href="widerruf.html">Vertrag widerrufen</a></li>
-          <li><button type="button" class="link-button" id="cookie-einstellungen">Cookie-Einstellungen</button></li>
         </ul>
       </nav>
     </div>
-    <p class="copyright">© 2026 Takterl FlexCo</p>
+    <p class="copyright">© 2026 Takterl FlexCo<br>Studienprojekt an der TU Wien. Fiktives Unternehmen, es werden keine Käufe abgewickelt.</p>
   </footer>
 </body>
 </html>

@@ -1,7 +1,11 @@
-/* ueber-uns.js: Animation erneut abspielen (Klasse entfernen und wieder setzen). */
-document.getElementById("nochmal").addEventListener("click", function () {
-  const logo = document.getElementById("bewegungsmarke");
-  logo.classList.remove("animiert");
-  void logo.getBoundingClientRect(); // Browser zwingen, den Zustand ohne Klasse kurz zu "sehen"
-  logo.classList.add("animiert");
-});
+/* ueber-uns.js: Animation der Bewegungsmarke erneut abspielen (Klasse entfernen und wieder setzen). */
+(function () {
+  var knopf = document.getElementById("nochmal");
+  if (!knopf) return;
+  knopf.addEventListener("click", function () {
+    var logo = document.getElementById("bewegungsmarke");
+    logo.classList.remove("animiert");
+    void logo.getBoundingClientRect();
+    logo.classList.add("animiert");
+  });
+})();

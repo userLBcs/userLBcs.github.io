@@ -9,10 +9,9 @@ Live: https://userlbcs.github.io
 
 | Datei | Inhalt | Aufgabe |
 |---|---|---|
-| index.html | Startseite | 0 |
+| index.html | Startseite und Über uns: Unternehmen, Geschäftsmodell, Marken, Nizza-Klassen | 0, 3 |
 | shop.html | Shop mit Demo-Bestellung | 0, 1 |
 | widerruf.html | Online-Widerruf (§ 13a FAGG) | – |
-| ueber-uns.html | Unternehmen, Marken, Nizza-Klassen | 0, 3 |
 | medien.html | Mediennachweise | 2 |
 | lizenz.html | Lizenzvertrag (EULA) | 4 |
 | datenschutz.html | Datenschutzerklärung | 5 |

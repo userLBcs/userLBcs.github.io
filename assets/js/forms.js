@@ -10,11 +10,11 @@ window.Takterl = window.Takterl || {};
   function messageFor(el) {
     if (el.dataset.error) return el.dataset.error;
     const v = el.validity;
-    if (v.valueMissing)    return "Dieses Feld ist ein Pflichtfeld.";
-    if (v.typeMismatch && el.type === "email") return "Bitte gib eine gültige E-Mail-Adresse ein, z. B. name@beispiel.at.";
-    if (v.patternMismatch) return "Das Format stimmt nicht.";
-    if (v.tooShort)        return "Bitte gib mindestens " + el.minLength + " Zeichen ein.";
-    return "Bitte überprüfe diese Eingabe.";
+    if (v.valueMissing)    return "Bitte füllen Sie dieses Feld aus.";
+    if (v.typeMismatch && el.type === "email") return "Bitte geben Sie eine gültige E-Mail-Adresse ein (z. B. name@beispiel.at).";
+    if (v.patternMismatch) return "Das Format ist ungültig.";
+    if (v.tooShort)        return "Bitte geben Sie mindestens " + el.minLength + " Zeichen ein.";
+    return "Bitte überprüfen Sie diese Eingabe.";
   }
 
   // Name, der in der Fehlerliste steht (Text des Labels bzw. der Legend)
@@ -104,7 +104,7 @@ window.Takterl = window.Takterl || {};
       summary.className = "error-summary";
       summary.setAttribute("tabindex", "-1");
       summary.innerHTML =
-        "<h2>" + (errors.length === 1 ? "1 Eingabe" : errors.length + " Eingaben") + " bitte korrigieren</h2><ul>" +
+        "<h2>Das Formular enthält " + (errors.length === 1 ? "einen Fehler" : errors.length + " Fehler") + "</h2><ul>" +
         errors.map(function (e) {
           return '<li><a href="#' + e.id + '">' + e.label + ": " + e.text + "</a></li>";
         }).join("") +

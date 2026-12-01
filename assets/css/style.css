@@ -1,142 +1,114 @@
 /* Takterl Stylesheet */
 
-/* Überschriften: Lora, Lizenz: SIL Open Font License 1.1 (assets/fonts/OFL.txt)
-   Fließtext: Arial bzw. Helvetica (auf jedem Computer vorhanden) */
+/* Schrift für Überschriften: Lora (SIL Open Font License 1.1, siehe assets/fonts/OFL.txt) */
+@font-face {
+  font-family: "Lora";
+  src: url("../fonts/lora-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+}
 @font-face {
   font-family: "Lora";
   src: url("../fonts/lora-latin-400-italic.woff2") format("woff2");
   font-style: italic;
   font-weight: 400;
 }
-@font-face {
-  font-family: "Lora";
-  src: url("../fonts/lora-latin-400-normal.woff2") format("woff2");
-  font-style: normal;
-  font-weight: 400;
-}
-
-* { box-sizing: border-box; }
 
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 15px;
-  line-height: 1.7;
+  font-size: 16px;
+  line-height: 1.5;
   color: #222;
   background: #fff;
 }
 
-h1, h2 {
-  font-family: "Lora", Georgia, serif;
-  font-style: italic;
-  font-weight: normal;
-}
-h1 { font-size: 28px; margin: 0 0 15px; }
-h2 { font-size: 21px; margin: 35px 0 15px; padding-bottom: 5px; border-bottom: 2px solid #333333; }
-h3 { font-size: 16px; margin: 20px 0 8px; }
+h1, h2, h3 { font-family: "Lora", Georgia, serif; font-weight: normal; overflow-wrap: break-word; hyphens: auto; }
+h1 { font-size: 30px; }
+h2 { font-size: 22px; margin-top: 30px; }
+h3 { font-size: 18px; }
 
 a { color: #333333; }
-a:hover { text-decoration: none; }
-img, video { max-width: 100%; height: auto; }
-:focus-visible { outline: 2px solid #333333; outline-offset: 1px; }
+img { max-width: 100%; height: auto; }
 
-.skip-link { position: absolute; left: 10px; top: -50px; background: #fff; color: #333333; padding: 5px 10px; z-index: 10; }
+.skip-link { position: absolute; left: 10px; top: -50px; background: #fff; padding: 5px; }
 .skip-link:focus { top: 10px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-.container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+.container { max-width: 1000px; margin: 0 auto; padding: 0 15px; }
 
-/* Kopfbereich: Bannerbild (Notenzeile Ode an die Freude, gemeinfrei) */
-.site-header { background: #fff; border-bottom: 2px solid #333333; }
+/* Kopf */
+.site-header { border-bottom: 1px solid #333333; }
 .banner { display: block; max-width: 1200px; margin: 0 auto; }
 .banner img { display: block; width: 100%; height: auto; }
 
-/* Inhalt + Seitenleiste */
-.layout { display: flex; flex-wrap: wrap; gap: 40px; padding-top: 30px; padding-bottom: 50px; }
-main { flex: 1 1 520px; min-width: 0; }
-.sidebar { flex: 0 1 240px; }
-.box { background: #f4f4f4; border: 1px solid #ddd; padding: 15px 20px; margin-bottom: 20px; font-size: 14px; }
-.box h2 { font-size: 18px; margin-top: 0; border: 0; padding: 0; }
+/* Inhalt links, Seitenleiste rechts */
+.layout { display: flex; flex-wrap: wrap; gap: 40px; padding-bottom: 40px; }
+main { flex: 1 1 500px; min-width: 0; }
+.sidebar { flex: 0 1 220px; padding-top: 20px; }
+.box { margin-bottom: 25px; }
+.box h2 { font-size: 18px; margin-top: 0; }
 
-main .container { max-width: none; padding: 0; }
-.section__intro, .hint { color: #555; }
-.hint { font-size: 13px; margin: 0 0 5px; }
+.breadcrumb ol { list-style: none; padding: 0; margin: 15px 0 0; font-size: 14px; }
+.breadcrumb li { display: inline; }
+.breadcrumb li + li::before { content: " > "; }
 
-.btn {
-  display: inline-block;
-  padding: 7px 16px;
-  border: 0;
-  background: #333333;
-  color: #fff;
-  font: inherit;
-  font-weight: 700;
-  text-decoration: none;
-  cursor: pointer;
-}
-.btn:hover { text-decoration: underline; color: #fff; }
-.btn--small { font-size: 13px; padding: 5px 10px; margin-bottom: 10px; }
+.menu { padding-left: 20px; }
+.menu li { margin-bottom: 8px; }
+.menu a[aria-current="page"] { font-weight: bold; }
 
-.card { border: 1px solid #ddd; padding: 15px 20px; margin-bottom: 15px; }
-.card h2, .card h3 { margin-top: 0; }
-.grid { display: grid; gap: 15px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
-.callout { background: #f4f4f4; border-left: 4px solid #ddd; padding: 10px 15px; margin: 15px 0; }
-.status:not(:empty) { background: #f4f4f4; padding: 8px 12px; }
-
-.specs { display: grid; grid-template-columns: auto 1fr; gap: 2px 15px; }
-.specs dt { font-weight: 700; }
-.specs dd { margin: 0; }
-
-.bild-rechts { float: right; width: 180px; margin: 0 0 15px 20px; }
-figure { margin: 0 0 15px; }
-figcaption { font-size: 12px; color: #555; line-height: 1.5; }
+/* Sonstiges */
+.hint { color: #555; font-size: 14px; }
+.callout { background: #eee; padding: 10px; }
+.status:not(:empty) { background: #eee; padding: 10px; }
+.specs dt { font-weight: bold; }
+.specs dd { margin: 0 0 8px 0; }
+.bild-rechts { float: right; width: 180px; margin: 0 0 10px 20px; }
+figcaption { font-size: 12px; color: #555; }
 audio { width: 100%; }
 
 /* Tabellen */
 .table-wrap { overflow-x: auto; }
-table { border-collapse: collapse; width: 100%; margin: 10px 0 15px; font-size: 14px; }
-th, td { padding: 8px 10px; text-align: left; vertical-align: top; border-bottom: 1px solid #ddd; }
-thead th { background: #333333; color: #fff; }
-.media-table { min-width: 650px; }
-.media-table--narrow { min-width: 0; }
-.media-table small { font-weight: 400; color: #555; }
+table { border-collapse: collapse; width: 100%; margin-bottom: 15px; }
+th, td { border: 1px solid #999; padding: 5px 8px; text-align: left; vertical-align: top; }
+thead th { background: #eee; }
+.media-table { min-width: 650px; font-size: 14px; }
 
 /* Formulare */
 .form fieldset { border: 0; padding: 0; margin: 0 0 20px; }
-.form legend { font-weight: 700; padding: 0; margin-bottom: 5px; }
+.form legend { font-weight: bold; padding: 0; }
 .field { margin-bottom: 12px; }
-.field label { display: block; font-weight: 700; }
+.field label { display: block; }
 .form input[type="text"], .form input[type="email"], .form select, .form textarea {
   width: 100%;
-  padding: 6px;
+  max-width: 400px;
+  padding: 4px;
   font: inherit;
-  border: 1px solid #767676;
+  box-sizing: border-box;
 }
-.choice { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 4px; }
-.choice input { margin-top: 5px; }
-.btn--wide { width: 100%; padding: 10px; }
+.choice { margin-bottom: 4px; }
+.summary__list dt { font-weight: bold; float: left; width: 110px; clear: left; }
+.summary__list dd { margin: 0 0 4px 110px; }
+.summary__total { font-weight: bold; }
 
-.summary__list { display: grid; grid-template-columns: auto 1fr; gap: 2px 15px; margin: 0; }
-.summary__list dd { margin: 0; text-align: right; }
-.summary__total { font-weight: 700; }
-
-.field-error { color: #b3261e; font-weight: 700; margin: 0 0 3px; }
-[aria-invalid="true"] { border: 2px solid #b3261e !important; }
-.error-summary { border: 2px solid #b3261e; padding: 10px 15px; margin-bottom: 20px; }
-.error-summary h2 { font-size: 17px; color: #b3261e; border: 0; margin: 0 0 5px; padding: 0; }
+.field-error { color: #b3261e; font-weight: bold; margin: 0 0 3px; }
+[aria-invalid="true"] { border: 2px solid #b3261e; }
+.error-summary { border: 2px solid #b3261e; padding: 5px 10px; margin-bottom: 15px; }
+.error-summary h2 { font-size: 18px; color: #b3261e; margin-top: 5px; }
 .error-summary a { color: #b3261e; }
-.confirmation { border: 2px solid #1e6b3a; padding: 15px; }
-.confirmation h2 { color: #1e6b3a; border: 0; margin-top: 0; }
+.confirmation { border: 2px solid #1e6b3a; padding: 10px; }
+.confirmation h2 { color: #1e6b3a; margin-top: 5px; }
 
-/* Über uns: Marken */
-.brand-card__type { font-size: 12px; font-weight: 700; text-transform: uppercase; color: #555; margin: 0 0 8px; }
-.brand-card__show { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 110px; margin-bottom: 10px; background: #f4f4f4; }
+/* Marken */
+.grid { display: flex; flex-wrap: wrap; gap: 20px; }
+.brand-card { flex: 1 1 180px; }
+.brand-card__type { font-weight: bold; color: #555; font-size: 14px; }
+.brand-card__show { display: flex; align-items: center; justify-content: center; gap: 10px; height: 110px; background: #eee; margin-bottom: 8px; }
 .brand-card__show--dark { background: #333333; }
 .brand-card__show svg { width: 60px; height: 60px; }
-.brand-card__word { color: #fff; font-size: 26px; font-weight: 700; }
-.swatch { width: 50px; height: 50px; border: 1px solid #ddd; }
+.brand-card__word { color: #fff; font-size: 26px; font-weight: bold; }
+.swatch { width: 50px; height: 50px; }
 .swatch--anthrazit { background: #333333; }
 .swatch--orange { background: #f28c28; }
-.shot img { border: 1px solid #ddd; }
 
 /* Bewegungsmarke: Pendel dreht sich um den Aufhängepunkt */
 .pendel { transform-box: view-box; transform-origin: 24px 37px; }
@@ -150,35 +122,9 @@ thead th { background: #333333; color: #fff; }
 }
 
 /* Footer */
-.site-footer { background: #333333; color: #fff; padding: 25px 0 15px; }
-.site-footer .grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; }
-.site-footer h2 {
-  font-family: "Lora", Georgia, serif;
-  font-style: normal;
-  font-size: 16px;
-  text-transform: uppercase;
-  text-decoration: underline;
-  border: 0;
-  margin: 0 0 10px;
-  padding: 0;
-}
+.site-footer { background: #eee; border-top: 1px solid #333333; padding: 15px 0; font-size: 14px; }
+.site-footer .grid > * { flex: 1 1 200px; }
+.site-footer h2 { font-size: 16px; margin: 0 0 5px; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; }
-.site-footer li { margin-bottom: 6px; }
-.site-footer a { color: #fff; text-decoration: none; }
-.site-footer a:hover { text-decoration: underline; color: #fff; }
-.site-footer a[aria-current="page"] { text-decoration: underline; }
-.site-footer :focus-visible { outline-color: #fff; }
-.copyright { text-align: center; margin: 20px 0 0; font-size: 14px; }
-
-/* Navigation in der Seitenleiste */
-.menu { list-style: none; margin: 0; padding: 0; }
-.menu li { border-bottom: 1px solid #ddd; }
-.menu li:last-child { border-bottom: 0; }
-.menu a { display: block; padding: 6px 0; color: #222; text-decoration: none; }
-.menu a:hover { text-decoration: underline; }
-.menu a[aria-current="page"] { font-weight: 700; }
-
-/* Pfad oben auf Unterseiten */
-.breadcrumb ol { list-style: none; margin: 0 0 20px; padding: 8px 12px; background: #f4f4f4; font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px; }
-.breadcrumb li + li::before { content: "›"; margin-right: 6px; color: #555; }
-.breadcrumb a { color: #555; }
+.copyright { text-align: center; margin: 15px 0 0; }
+.site-footer li { margin-bottom: 8px; }

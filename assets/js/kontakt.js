@@ -11,7 +11,7 @@
   T.initForm(form, function () {
     T.showConfirmation(form,
       '<h2 id="bestaetigung-titel">Nachricht gesendet (Demo)</h2>' +
-      '<p>Anfragen werden in der Regel innerhalb von zwei Werktagen beantwortet. Hinweis: Studienprojekt, es wurde keine Nachricht versendet.</p>'
+      '<p>Anfragen werden in der Regel innerhalb von zwei Werktagen beantwortet.</p>'
     );
   });
 })(window.Takterl);

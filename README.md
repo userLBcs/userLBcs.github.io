@@ -1,7 +1,7 @@
-# Takterl – Webshop (Studienprojekt)
+# Takterl – Webshop
 
-Statischer Webshop für die fiktive Übe-App „Takterl“ der fiktiven Takterl FlexCo.
-Übung „Daten- und Informatikrecht“, TU Wien. Es werden keine echten Käufe abgewickelt.
+Statischer Webshop für die Übe-App „Takterl“ der Takterl FlexCo.
+Autor: Luis Brauner
 
 Live: https://userlbcs.github.io
 

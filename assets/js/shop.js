@@ -10,17 +10,7 @@
   };
   const VAT = 0.20;
 
-  // 1. Free-Download (Demo)
-  const dlButton = document.getElementById("free-download");
-  const dlStatus = document.getElementById("free-status");
-  if (dlButton) {
-    dlButton.addEventListener("click", function () {
-      // role="status" am Ziel-Element -> Screenreader liest den Text automatisch vor
-      dlStatus.textContent = "Demo: Im Rahmen des Studienprojekts wird keine Datei bereitgestellt.";
-    });
-  }
-
-  // 2. Bestellübersicht
+  // 1. Bestellübersicht
   const form = document.getElementById("bestellung");
   if (!form) return;
 
@@ -46,7 +36,7 @@
   });
   updateSummary();
 
-  // 3. Absenden (Demo)
+  // 2. Absenden (Demo)
   T.initForm(form, function (data) {
     const plan = selectedPlan();
     const orderNo = T.demoNumber("TK");
@@ -59,7 +49,6 @@
       '<p>' + (sofort
         ? "Der Lizenzschlüssel wird per E-Mail versendet."
         : "Die Freischaltung erfolgt nach Ablauf der 14-tägigen Rücktrittsfrist.") + '</p>' +
-      '<p>Hinweis: Studienprojekt. Es wurden keine Daten übertragen und keine Zahlung durchgeführt.</p>' +
       '<p>Die Bestellnummer wird für einen <a href="widerruf.html">Widerruf</a> benötigt.</p>'
     );
   });

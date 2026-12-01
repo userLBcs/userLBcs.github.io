@@ -18,8 +18,7 @@
         '<dt>Bestellnummer</dt><dd data-field="bestellnr"></dd>' +
         '<dt>Umfang</dt><dd>' + (teil ? "Teilwiderruf" : "gesamter Vertrag") + '</dd>' +
       '</dl>' +
-      '<p>Diese Bestätigung wird zusätzlich per E-Mail versendet. ' +
-      'Hinweis: Studienprojekt, es wurden keine Daten übertragen.</p>'
+      '<p>Diese Bestätigung wird zusätzlich per E-Mail versendet.</p>'
     );
     document.querySelector('[data-field="name"]').textContent = data.get("name");
     document.querySelector('[data-field="bestellnr"]').textContent = data.get("bestellnr").toUpperCase();

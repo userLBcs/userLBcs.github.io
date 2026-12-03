@@ -11,7 +11,7 @@
 
     // Eingaben der Nutzer:innen werden über textContent eingefügt (nicht innerHTML) -> kein Einschleusen von HTML möglich
     T.showConfirmation(form,
-      '<h2 id="bestaetigung-titel">Widerruf eingegangen (Demo)</h2>' +
+      '<h2>Widerruf eingegangen (Demo)</h2>' +
       '<p>Eingang: <strong>' + now + '</strong></p>' +
       '<dl class="summary__list">' +
         '<dt>Name</dt><dd data-field="name"></dd>' +

@@ -10,7 +10,7 @@
 
   T.initForm(form, function () {
     T.showConfirmation(form,
-      '<h2 id="bestaetigung-titel">Nachricht gesendet (Demo)</h2>' +
+      '<h2>Nachricht gesendet (Demo)</h2>' +
       '<p>Anfragen werden in der Regel innerhalb von zwei Werktagen beantwortet.</p>'
     );
   });

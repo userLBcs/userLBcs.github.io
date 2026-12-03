@@ -11,11 +11,10 @@ Live: https://userlbcs.github.io
 |---|---|---|
 | index.html | Startseite und Über uns: Unternehmen, Geschäftsmodell, Marken, Nizza-Klassen | 0, 3 |
 | shop.html | Shop mit Demo-Bestellung | 0, 1 |
-| widerruf.html | Online-Widerruf (§ 13a FAGG) | – |
 | medien.html | Mediennachweise | 2 |
 | lizenz.html | Lizenzvertrag (EULA) | 4 |
 | datenschutz.html | Datenschutzerklärung | 5 |
-| kontakt.html | Kontakt und Kontaktformular | 6 |
+| kontakt.html | Kontakt, Kontaktformular und Online-Widerruf (§ 13a FAGG) | 6 |
 | impressum.html | Impressum | 6 |
 | barrierefreiheit.html | Erklärung zur Barrierefreiheit | 1 |
 

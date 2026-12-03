@@ -44,12 +44,12 @@
 
     // Nutzereingaben werden NICHT ins HTML geschrieben (kein innerHTML mit Fremddaten -> kein XSS)
     T.showConfirmation(form,
-      '<h2 id="bestaetigung-titel">Bestellung eingegangen (Demo)</h2>' +
+      '<h2>Bestellung eingegangen (Demo)</h2>' +
       '<p>Bestellnummer: <strong>' + orderNo + '</strong>, ' + plan.name + ', ' + T.euro(plan.price) + '.</p>' +
       '<p>' + (sofort
         ? "Der Lizenzschlüssel wird per E-Mail versendet."
         : "Die Freischaltung erfolgt nach Ablauf der 14-tägigen Rücktrittsfrist.") + '</p>' +
-      '<p>Die Bestellnummer wird für einen <a href="widerruf.html">Widerruf</a> benötigt.</p>'
+      '<p>Die Bestellnummer wird für einen <a href="kontakt.html#vertrag-widerrufen">Widerruf</a> benötigt.</p>'
     );
   });
 })(window.Takterl);

@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Takterl | Kontakt</title>
-  <meta name="description" content="Kontakt zur Takterl FlexCo in Linz.">
+  <title>Takterl | Kontakt und Vertrag widerrufen</title>
+  <meta name="description" content="Kontakt zur Takterl FlexCo in Linz und Online-Widerruf.">
   <link rel="icon" href="assets/img/takterl-bildmarke.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/forms.js" defer></script>
   <script src="assets/js/kontakt.js" defer></script>
+  <script src="assets/js/widerruf.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
@@ -24,11 +25,11 @@
       <nav class="breadcrumb" aria-label="Pfad">
         <ol>
           <li><a href="index.html">Startseite</a></li>
-          <li aria-current="page">Kontakt</li>
+          <li aria-current="page">Kontakt und Vertrag widerrufen</li>
         </ol>
       </nav>
 
-      <h1>Kontakt</h1>
+      <h1>Kontakt und Vertrag widerrufen</h1>
 
       <h2>Adresse</h2>
       <p>Takterl FlexCo<br>Musterstraße 12<br>4020 Linz, Österreich</p>
@@ -78,6 +79,67 @@
 
         <button type="submit">Absenden</button>
       </form>
+
+      <h2 id="vertrag-widerrufen">Vertrag widerrufen</h2>
+      <p>Mit diesem Formular können Sie den Rücktritt von einem Vertrag online erklären. Die Frist beträgt 14 Tage ab Vertragsabschluss.
+         Die Erklärung ist rechtzeitig, wenn sie innerhalb der Frist abgesendet wird.</p>
+      <noscript><p class="callout">Für das Online-Formular wird JavaScript benötigt. Alternativ können Sie das Muster-Widerrufsformular unten verwenden.</p></noscript>
+
+      <h3 id="widerruf-titel">Online-Widerruf</h3>
+      <form id="widerruf" class="form card" aria-labelledby="widerruf-titel">
+        <p class="hint">Pflichtfelder sind mit <span aria-hidden="true">*</span><span class="sr-only">Sternchen</span> gekennzeichnet.</p>
+
+        <div class="field">
+          <label for="w-name">Vor- und Nachname <span aria-hidden="true">*</span></label>
+          <input type="text" id="w-name" name="name" autocomplete="name" required
+                 data-error="Bitte geben Sie Ihren Namen ein.">
+        </div>
+
+        <div class="field">
+          <label for="w-bestellnr">Bestellnummer <span aria-hidden="true">*</span></label>
+          <p class="hint" id="w-bestellnr-hint">Format: TK-2026-12345 (siehe Bestellbestätigung)</p>
+          <input type="text" id="w-bestellnr" name="bestellnr" required
+                 pattern="[Tt][Kk]-[0-9]{4}-[0-9]{5}" aria-describedby="w-bestellnr-hint"
+                 data-error="Bitte geben Sie die Bestellnummer im Format TK-2026-12345 ein.">
+        </div>
+
+        <div class="field">
+          <label for="w-email">E-Mail-Adresse für die Eingangsbestätigung <span aria-hidden="true">*</span></label>
+          <input type="email" id="w-email" name="email" autocomplete="email" required>
+        </div>
+
+        <fieldset id="gruppe-umfang" data-group>
+          <legend>Umfang des Widerrufs <span aria-hidden="true">*</span></legend>
+          <div class="choice">
+            <input type="radio" id="umfang-ganz" name="umfang" value="ganz" required checked>
+            <label for="umfang-ganz">gesamter Vertrag</label>
+          </div>
+          <div class="choice">
+            <input type="radio" id="umfang-teil" name="umfang" value="teil">
+            <label for="umfang-teil">nur ein Teil des Vertrags</label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="w-teil">Bei Teilwiderruf: betroffene Teile (optional)</label>
+          <textarea id="w-teil" name="teil" rows="3"></textarea>
+        </div>
+
+        <button type="submit">Widerruf bestätigen</button>
+      </form>
+
+      <h3 id="muster">Muster-Widerrufsformular</h3>
+      <p>Muster-Widerrufsformular nach Anhang I Teil B FAGG. Die Verwendung ist nicht verpflichtend.</p>
+      <blockquote class="callout">
+        <p>An Takterl FlexCo, Musterstraße 12, 4020 Linz, Österreich, E-Mail: widerruf@takterl.example</p>
+        <p>Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*)/die Erbringung der folgenden Dienstleistung (*)</p>
+        <p>Bestellt am (*)/erhalten am (*)<br>
+           Name des/der Verbraucher(s)<br>
+           Anschrift des/der Verbraucher(s)<br>
+           Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)<br>
+           Datum</p>
+        <p>(*) Unzutreffendes streichen.</p>
+      </blockquote>
     </main>
 
     <aside class="sidebar" aria-label="Seitenleiste">
@@ -86,20 +148,6 @@
         <p>Takterl Free herunterladen oder Takterl Plus bestellen.</p>
         <p><a href="shop.html">Zum Shop</a></p>
       </div>
-      <nav class="box" id="seitennavigation" aria-label="Seitennavigation">
-        <h2>Seiten</h2>
-        <ul class="menu">
-          <li><a href="index.html">Über uns</a></li>
-          <li><a href="shop.html">Shop</a></li>
-          <li><a href="lizenz.html">Lizenz</a></li>
-          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
-          <li><a href="medien.html">Mediennachweise</a></li>
-          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
-          <li><a href="impressum.html">Impressum</a></li>
-          <li><a href="datenschutz.html">Datenschutz</a></li>
-          <li><a href="widerruf.html">Vertrag widerrufen</a></li>
-        </ul>
-      </nav>
       <div class="box">
         <h2>Kontakt</h2>
         <p>office@takterl.example<br>Tel. +43 732 000 000<br>Mo. bis Fr. 9 bis 16 Uhr</p>
@@ -121,6 +169,7 @@
         <h2>Informationen</h2>
         <ul>
           <li><a href="index.html">Über uns</a></li>
+          <li><a href="shop.html">Shop</a></li>
           <li><a href="lizenz.html">Lizenz (EULA)</a></li>
           <li><a href="medien.html">Mediennachweise</a></li>
           <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
@@ -131,7 +180,7 @@
         <ul>
           <li><a href="impressum.html">Impressum</a></li>
           <li><a href="datenschutz.html">Datenschutz</a></li>
-          <li><a href="widerruf.html">Vertrag widerrufen</a></li>
+          <li><a href="kontakt.html#vertrag-widerrufen">Vertrag widerrufen</a></li>
         </ul>
       </nav>
     </div>

@@ -1,4 +1,4 @@
-/* widerruf.js: Online-Widerruf mit Eingangsbestätigung (§ 13a FAGG). Braucht forms.js. */
+/* widerruf.js: Online-Widerruf mit Eingangsbestätigung. Braucht forms.js. */
 
 (function (T) {
   "use strict";

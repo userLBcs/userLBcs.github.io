@@ -14,7 +14,7 @@ Live: https://userlbcs.github.io
 | medien.html | Mediennachweise | 2 |
 | lizenz.html | Lizenzvertrag (EULA) | 4 |
 | datenschutz.html | Datenschutzerklärung | 5 |
-| kontakt.html | Kontakt, Kontaktformular und Online-Widerruf (§ 13a FAGG) | 6 |
+| kontakt.html | Kontakt, Kontaktformular und Online-Widerruf | 6 |
 | impressum.html | Impressum | 6 |
 | barrierefreiheit.html | Erklärung zur Barrierefreiheit | 1 |
 

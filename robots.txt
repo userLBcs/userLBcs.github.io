@@ -1,5 +1,5 @@
 # robots.txt – Takterl FlexCo
-# Nutzungsvorbehalt gemäß § 42h Abs. 6 UrhG (Text- und Data-Mining):
+# Nutzungsvorbehalt für Text- und Data-Mining:
 # Suchmaschinen dürfen die Seite indexieren, KI-Training ist nicht erlaubt.
 
 User-agent: *
